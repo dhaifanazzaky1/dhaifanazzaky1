@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 70" width="100%">
+<style>circle{animation:p 1.5s ease-in-out infinite}@keyframes p{50%{opacity:.15}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="bg" x2="1"><stop stop-color="#0b1a45"/><stop offset="1" stop-color="#040818"/></linearGradient></defs>
+<rect x="1" y="1" width="898" height="68" rx="14" fill="url(#bg)" stroke="#1c3578" stroke-width="2"/>
+<rect x="18" y="18" width="6" height="34" rx="3" fill="#22e4ff"/>
+<text x="40" y="45" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="800" fill="#fff">Get in Touch</text>
+<rect y="66" width="160" height="3" rx="1.5" fill="#22e4ff"><animate attributeName="x" values="14;726;14" dur="5s" repeatCount="indefinite"/></rect>
+<circle cx="822" cy="35" r="5" fill="#22e4ff"/><circle cx="844" cy="35" r="5" fill="#3b8bff" style="animation-delay:.3s"/><circle cx="866" cy="35" r="5" fill="#3b5bff" style="animation-delay:.6s"/>
+</svg>
